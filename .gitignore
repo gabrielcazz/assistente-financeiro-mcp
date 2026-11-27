@@ -1,0 +1,16 @@
+# Dependências e build
+node_modules/
+dist/
+.vite/
+
+# Variáveis de ambiente e chaves MCP locais (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+mcp.json
+.cursor/mcp.json
+.vscode/mcp.json
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
